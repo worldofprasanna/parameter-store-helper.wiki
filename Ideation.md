@@ -3,7 +3,7 @@
 3. Input - get the base path from which recursive search is made.
 4. Currently using the command 
 
-`alias ssm='aws ssm get-parameters-by-path --path /config/security-filter_dev/ --recursive --with-decryption | jq -r '\''.Parameters[] | "\(.Name) : \(.Value)"'\'' | fzf'` 
+`alias ssm='aws ssm get-parameters-by-path --path /config/some-app/ --recursive --with-decryption | jq -r '\''.Parameters[] | "\(.Name) : \(.Value)"'\'' | fzf'` 
 
 and this can be done using library
 
